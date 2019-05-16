@@ -1,4 +1,5 @@
 According to the two tutorials below, we followed all the step necessary to set up the Google Voice Assitant on our Raspberry Pi. However, we ran into the same issue that is currently open for the SDK for Python: https://github.com/googlesamples/assistant-sdk-python/issues/316#issue-396547155
+https://stackoverflow.com/questions/55801594/google-assistant-api-stopped-responding-to-ok-google-stuck-on-media-state-idl
 
 Tutorials:
 1. https://pimylifeup.com/raspberry-pi-google-assistant/
